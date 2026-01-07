@@ -7,3 +7,4 @@ edition = "2021"
 
 [dependencies]
 risc0-zkvm = { version = "^3.0.4", default-features = false, features = ['std'] }
+core = { path = "../../core", package = "core" }
